@@ -1,0 +1,9 @@
+pandas
+numpy
+python-dotenv
+pypdf
+langchain-core
+langchain-community
+langchain-openai
+faiss-cpu
+openai
